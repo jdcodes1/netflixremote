@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #141414;
+  color: #ffffff;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+  overscroll-behavior: none;
+}
+
+/* Prevent zoom on input focus (iOS) */
+input, textarea {
+  font-size: 16px;
+}
+
+/* Active button press effect */
+.btn-press:active {
+  transform: scale(0.92);
+  transition: transform 0.05s;
+}
+
+/* Button base styles */
+.remote-btn {
+  @apply flex items-center justify-center rounded-xl bg-netflix-card text-white
+         transition-all duration-100 active:bg-netflix-hover active:scale-95
+         min-h-[48px] min-w-[48px] select-none cursor-pointer;
+}
+
+.remote-btn-accent {
+  @apply remote-btn bg-netflix-red active:bg-red-700;
+}
